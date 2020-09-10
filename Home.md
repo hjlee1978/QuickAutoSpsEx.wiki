@@ -9,3 +9,7 @@ Welcome to the QuickAutoSpsEx wiki!
 ## 국방규격·표준서의 서식 및 작성에 관한 지침
 
 * [국가법령정보센터 국방규격·표준서의 서식 및 작성에 관한 지침](http://www.dapa.go.kr/dapa/rlm/rllawd/RlmNttList.do?menuId=340&SelctgryId=6)
+
+## 참고
+
+* [한글과컴퓨터 HwpCtrl 개발자 매뉴얼](https://www.hancom.com/board/devmanualList.do)
