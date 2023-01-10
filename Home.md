@@ -13,3 +13,4 @@ Welcome to the QuickAutoSpsEx wiki!
 ## 참고
 
 * [한글과컴퓨터 HwpCtrl 개발자 매뉴얼](https://www.hancom.com/board/devmanualList.do)
+* [InnoSetup](https://jrsoftware.org/isinfo.php) 
